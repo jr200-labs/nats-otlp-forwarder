@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.7](https://github.com/jr200-labs/nats-otlp-forwarder/compare/v0.1.6...v0.1.7) (2026-12-25)
+
+
+### Bug Fixes
+
+* **ci:** sync release configuration with the shared channel ([#52](https://github.com/jr200-labs/nats-otlp-forwarder/issues/52)) ([c50e890](https://github.com/jr200-labs/nats-otlp-forwarder/commit/c50e8908e4ceedc07674130633ed2b73e0a8ef2b))
+
 ## [0.1.6](https://github.com/jr200-labs/nats-otlp-forwarder/compare/v0.1.5...v0.1.6) (2026-10-24)
 
 
